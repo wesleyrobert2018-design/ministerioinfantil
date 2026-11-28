@@ -1,0 +1,247 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Ministério Infantil Pronto 2027 · o ano inteiro de aulas e organização</title>
+<meta name="description" content="48 aulas de escola dominical com falas prontas, escala de voluntários, autorização das famílias, datas especiais e planilhas automáticas para o ministério infantil de 2027.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Fraunces:wght@600;800&family=Nunito+Sans:wght@400;600;800&display=swap">
+<style>
+:root{--bg:#FBFAF6;--surface:#fff;--ink:#16304A;--muted:#4B5F73;--line:#DCE4EA;--sun:#F2B705;--sun-ink:#2A2000;--sky:#E6F1F7;--leaf:#2F7D5B;--btn:#16304A;--btn-ink:#fff;
+box-sizing:border-box;padding-top:env(safe-area-inset-top,0px);padding-bottom:env(safe-area-inset-bottom,0px)}
+@media (prefers-color-scheme:dark){:root:not([data-theme="light"]){--bg:#0F1A26;--surface:#172636;--ink:#EEF3F7;--muted:#A9B8C6;--line:#2A3C4F;--sky:#1B3045;--leaf:#6FD0A2;--btn:#F2B705;--btn-ink:#2A2000;color-scheme:dark}}
+:root[data-theme="dark"]{--bg:#0F1A26;--surface:#172636;--ink:#EEF3F7;--muted:#A9B8C6;--line:#2A3C4F;--sky:#1B3045;--leaf:#6FD0A2;--btn:#F2B705;--btn-ink:#2A2000;color-scheme:dark}
+html{scroll-padding-top:env(safe-area-inset-top,0px);scroll-behavior:smooth}
+*{box-sizing:border-box}
+body{margin:0;background:var(--bg);color:var(--ink);font:400 17px/1.6 "Nunito Sans",system-ui,-apple-system,"Segoe UI",sans-serif}
+h1,h2,h3{font-family:Fraunces,Georgia,"Times New Roman",serif;line-height:1.15;margin:0 0 .5em;letter-spacing:-.01em}
+h1{font-size:clamp(2rem,6vw,3.3rem);font-weight:800}
+h2{font-size:clamp(1.6rem,4.4vw,2.3rem);font-weight:800}
+h3{font-size:1.2rem;font-weight:600}
+p{margin:0 0 1em}
+.w{max-width:1040px;margin:0 auto;padding:0 20px}
+section{padding:56px 0}
+.top{background:var(--sun);color:var(--sun-ink);text-align:center;font-weight:800;padding:10px 16px;font-size:.95rem}
+.hero{display:grid;gap:32px;align-items:center;padding:48px 0 40px}
+@media(min-width:860px){.hero{grid-template-columns:1.15fr .85fr}}
+.lead{font-size:1.15rem;color:var(--muted);max-width:34em}
+.btn{display:inline-block;background:var(--btn);color:var(--btn-ink);font-weight:800;text-decoration:none;padding:15px 26px;border-radius:12px;font-size:1.05rem}
+.btn:focus-visible,summary:focus-visible{outline:3px solid var(--sun);outline-offset:3px}
+.btn.alt{background:transparent;color:var(--ink);border:2px solid var(--line)}
+.small{font-size:.9rem;color:var(--muted)}
+.nums{display:flex;gap:28px;flex-wrap:wrap;margin:26px 0 0;padding:0;list-style:none}
+.nums b{display:block;font:800 1.7rem Fraunces,Georgia,serif}
+.sheet{background:var(--surface);border:2px solid var(--ink);border-radius:16px;padding:22px;box-shadow:8px 8px 0 var(--sun)}
+.sheet h3{margin:0 0 2px}
+.sheet .row{display:grid;grid-template-columns:78px 1fr;gap:10px;padding:9px 0;border-top:1px dashed var(--line);font-size:.95rem}
+.sheet .row b{color:var(--leaf)}
+.say{background:var(--sky);border-radius:10px;padding:12px 14px;margin-top:12px;font-size:.93rem;font-style:italic}
+.alt-bg{background:var(--sky)}
+.pains{list-style:none;padding:0;margin:0 0 1.2em;display:grid;gap:12px}
+.pains li{padding-left:30px;position:relative}
+.pains li::before{content:"✕";position:absolute;left:0;color:#C0392B;font-weight:800}
+.grid{display:grid;gap:16px;grid-template-columns:repeat(auto-fit,minmax(270px,1fr))}
+.card{background:var(--surface);border:1px solid var(--line);border-radius:14px;padding:22px}
+.card.big{grid-column:1/-1;border:2px solid var(--ink)}
+.card .n{color:var(--leaf);font-weight:800;font-size:.9rem}
+.card p{margin:0;color:var(--muted);font-size:.97rem}
+.tbl{overflow-x:auto}
+table{border-collapse:collapse;width:100%;min-width:520px;background:var(--surface)}
+th,td{padding:13px 16px;text-align:left;border-bottom:1px solid var(--line);vertical-align:top}
+th{font-family:Fraunces,Georgia,serif}
+td:last-child{color:var(--leaf);font-weight:600}
+.plans{display:grid;gap:20px;grid-template-columns:repeat(auto-fit,minmax(290px,1fr));align-items:start}
+.plan{background:var(--surface);border:1px solid var(--line);border-radius:18px;padding:28px}
+.plan.hot{border:3px solid var(--ink)}
+.tag{display:inline-block;background:var(--sun);color:var(--sun-ink);font-weight:800;font-size:.85rem;padding:4px 12px;border-radius:99px;margin-bottom:12px}
+.price{font:800 3rem Fraunces,Georgia,serif;line-height:1}
+.price s{font:400 1rem "Nunito Sans",sans-serif;color:var(--muted);margin-right:6px}
+.plan ul{list-style:none;padding:0;margin:18px 0 22px;display:grid;gap:9px}
+.plan li{padding-left:26px;position:relative;font-size:.97rem}
+.plan li::before{content:"✓";position:absolute;left:0;color:var(--leaf);font-weight:800}
+.plan li.no{color:var(--muted);text-decoration:line-through}
+.plan li.no::before{content:"–";color:var(--muted)}
+.plan .btn{display:block;text-align:center}
+.guar{display:flex;gap:18px;align-items:flex-start;background:var(--surface);border:1px dashed var(--ink);border-radius:14px;padding:22px}
+details{background:var(--surface);border:1px solid var(--line);border-radius:12px;padding:16px 20px;margin-bottom:10px}
+summary{cursor:pointer;font-weight:800}
+details p{margin:10px 0 0;color:var(--muted)}
+footer{padding:36px 0 56px;color:var(--muted);font-size:.85rem;text-align:center}
+@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
+</style>
+</head>
+<body>
+<div class="top">Condição de lançamento: Kit Completo por R$ 37 · acesso imediato no seu e-mail</div>
+
+<header class="w hero">
+  <div>
+    <h1>O ano de 2027 do seu ministério infantil, aula por aula, já pronto</h1>
+    <p class="lead">48 aulas de escola dominical com roteiro e falas, escala de voluntários, autorização e cadastro das famílias, datas especiais e planilhas que calculam sozinhas. Você coloca o nome da igreja e usa no mesmo domingo.</p>
+    <p><a class="btn" href="#planos">Quero ver os planos</a></p>
+    <p class="small">PDF para imprimir + Word editável · entrega imediata no e-mail</p>
+    <ul class="nums">
+      <li><b>+100</b>documentos prontos</li>
+      <li><b>48</b>aulas com falas</li>
+      <li><b>6</b>planilhas automáticas</li>
+    </ul>
+  </div>
+  <aside class="sheet" aria-label="Exemplo de aula do material">
+    <h3>Aula 14 · Davi e o gigante</h3>
+    <p class="small" style="margin:0 0 8px">Roteiro de 45 minutos · 6 a 8 anos</p>
+    <div class="row"><b>0–10 min</b><span>Acolhida, oração e música de entrada</span></div>
+    <div class="row"><b>10–22 min</b><span>História bíblica com perguntas para as crianças</span></div>
+    <div class="row"><b>22–38 min</b><span>Atividade e versículo da semana</span></div>
+    <div class="row"><b>38–45 min</b><span>Encerramento e recado para os pais</span></div>
+    <div class="say">“Quando a gente sente medo, quem está do nosso lado? Vamos falar juntos o versículo.”</div>
+  </aside>
+</header>
+
+<section class="alt-bg">
+  <div class="w">
+    <h2>Servir no ministério infantil não deveria ser improviso de sábado à noite</h2>
+    <p class="lead">E não é falta de amor pelas crianças. É falta de material pronto para a rotina de quem lidera.</p>
+    <ul class="pains">
+      <li>É sábado à noite e a aula de amanhã ainda não existe. Você monta na pressa, de novo.</li>
+      <li>O voluntário novo chega no domingo e ninguém explicou o que fazer nem o que falar.</li>
+      <li>Falta escala: o professor avisa de última hora e você descobre na porta da sala.</li>
+      <li>Uma criança se machuca ou chora sem parar, e não há ficha de ocorrência nem contato dos pais à mão.</li>
+      <li>Os pais perguntam o que os filhos aprenderam e você não tem nada para entregar.</li>
+      <li>Natal, Páscoa e Dia das Crianças chegam e o planejamento começa em cima da hora.</li>
+    </ul>
+    <p>O <strong>Ministério Infantil Pronto 2027</strong> entrega cada domingo já pensado: a aula com o tempo de cada momento, as falas para conduzir e o documento para registrar.</p>
+  </div>
+</section>
+
+<section>
+  <div class="w">
+    <h2>Sete coleções que cobrem o ano inteiro do ministério</h2>
+    <p class="lead">Cada documento vem em PDF para imprimir e em Word para editar.</p>
+    <div class="grid">
+      <div class="card big"><div class="n">Coleção 2 · 52 documentos</div><h3>48 aulas de escola dominical</h3><p>Uma aula por domingo, com roteiro de 45 minutos, texto bíblico, atividade, versículo da semana, recado para os pais e 2 falas prontas. Cada aula traz adaptações para 3 a 5, 6 a 8 e 9 a 11 anos. Mais ficha de chamada, avaliação da aula e combinados da turma.</p></div>
+      <div class="card"><div class="n">Coleção 1 · 6 documentos</div><h3>Calendário e planejamento 2027</h3><p>Calendário com datas cristãs e eventos da igreja, plano anual do ministério, checklist mês a mês e agenda semanal.</p></div>
+      <div class="card"><div class="n">Coleção 3 · 9 documentos</div><h3>Equipe de voluntários</h3><p>Ficha de inscrição, combinados da equipe, roteiro de treinamento, escala mensal e modelo de reunião de líderes com pauta.</p></div>
+      <div class="card"><div class="n">Coleção 4 · 12 documentos</div><h3>Famílias e segurança das crianças</h3><p>Ficha de cadastro, autorização de saída, controle de entrada e retirada, registro de ocorrência, termo de uso de imagem e orientações aos pais.</p></div>
+      <div class="card"><div class="n">Coleção 5 · 10 documentos</div><h3>Datas especiais</h3><p>Programações prontas para Páscoa, Dia das Mães e dos Pais, Dia das Crianças e Natal, com roteiro, convite e lembrancinha.</p></div>
+      <div class="card"><div class="n">Coleção 6 · 8 documentos</div><h3>Rotina e registros</h3><p>Relatório mensal, relatório anual, passagem de turma, pesquisa com os pais e comunicados prontos para o grupo da igreja.</p></div>
+      <div class="card"><div class="n">Coleção 7 · 6 planilhas</div><h3>Planilhas automáticas</h3><p>Frequência das crianças, aniversariantes do mês, escala de voluntários, controle de materiais e visitantes.</p></div>
+    </div>
+  </div>
+</section>
+
+<section class="alt-bg">
+  <div class="w">
+    <h2>Não é uma pasta de formulários. É o trabalho resolvido</h2>
+    <div class="tbl"><table>
+      <thead><tr><th>No improviso</th><th>Com o Ministério Infantil Pronto</th></tr></thead>
+      <tbody>
+        <tr><td>Aula montada no sábado à noite</td><td>48 aulas no calendário de 2027, com o tempo de cada momento</td></tr>
+        <tr><td>Voluntário novo perdido</td><td>Roteiro de treinamento e kit de acolhida</td></tr>
+        <tr><td>Escala feita no WhatsApp</td><td>Planilha de escala que organiza o mês</td></tr>
+        <tr><td>Dúvida sobre quem pode retirar a criança</td><td>Autorização e controle de entrada e saída</td></tr>
+        <tr><td>Pais sem retorno</td><td>Recado semanal pronto para cada aula</td></tr>
+        <tr><td>Arquivo que não abre</td><td>PDF e Word, sempre os dois</td></tr>
+      </tbody>
+    </table></div>
+  </div>
+</section>
+
+<section>
+  <div class="w">
+    <h2>Três bônus que não vêm no plano básico</h2>
+    <div class="grid">
+      <div class="card"><div class="n">Bônus 1 · de R$ 47</div><h3>Natal e Fim de Ano 2026 Pronto</h3><p>Para usar agora: programação de Natal, roteiro de culto das crianças, convite aos pais e carta de encerramento para a equipe.</p></div>
+      <div class="card"><div class="n">Bônus 2 · de R$ 37</div><h3>Banco de Falas para Situações Difíceis</h3><p>30 situações em que a gente trava, como a criança que chora, a que não para quieta e o pai que reclama, cada uma com a fala pronta.</p></div>
+      <div class="card"><div class="n">Bônus 3 · de R$ 37</div><h3>Primeiros 30 Dias na Liderança Infantil</h3><p>O que fazer em cada semana de quem acabou de assumir o ministério e o guia para acolher voluntário novo.</p></div>
+    </div>
+  </div>
+</section>
+
+<section class="alt-bg" id="planos">
+  <div class="w">
+    <h2>Comece nesta semana</h2>
+    <p class="lead">Pagamento único. Sem mensalidade.</p>
+    <div class="plans">
+      <div class="plan">
+        <h3>Plano Básico</h3>
+        <p class="small">só o essencial para começar</p>
+        <div class="price"><s>R$ 47</s>R$ 19,90</div>
+        <ul>
+          <li>10 aulas de escola dominical (fevereiro e março)</li>
+          <li>Calendário 2027 e checklist mês a mês</li>
+          <li>Cadastro e autorização das famílias</li>
+          <li>30 documentos em PDF e Word</li>
+          <li class="no">As outras 38 aulas do ano</li>
+          <li class="no">As 6 planilhas automáticas</li>
+          <li class="no">Equipe de voluntários e datas especiais</li>
+          <li class="no">Os 3 bônus</li>
+        </ul>
+        <a class="btn alt" href="#comprar-basico">Quero o Plano Básico</a>
+        <p class="small" style="margin:10px 0 0">Garantia de 7 dias</p>
+      </div>
+      <div class="plan hot">
+        <span class="tag">Mais escolhido</span>
+        <h3>Kit Completo</h3>
+        <p class="small">tudo, para o ano inteiro do ministério</p>
+        <div class="price"><s>R$ 97</s>R$ 37</div>
+        <p class="small" style="margin-top:8px">Por R$ 17,10 a mais, você leva o ano inteiro.</p>
+        <ul>
+          <li>As 7 coleções completas: +100 documentos</li>
+          <li>48 aulas: o ano de 2027 inteiro</li>
+          <li>Equipe de voluntários e segurança das crianças</li>
+          <li>Páscoa, Dia das Crianças, Natal e mais</li>
+          <li>As 6 planilhas automáticas</li>
+          <li>Os 3 bônus, incluindo Natal e Fim de Ano 2026</li>
+          <li>Tudo em PDF e em Word editável</li>
+          <li>Acesso vitalício</li>
+        </ul>
+        <a class="btn" href="#comprar-kit">Quero o Kit Completo</a>
+        <p class="small" style="margin:10px 0 0">Garantia de 30 dias</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section>
+  <div class="w">
+    <div class="guar">
+      <div style="font-size:2rem" aria-hidden="true">🛡️</div>
+      <div>
+        <h3>Garantia incondicional</h3>
+        <p style="margin:0">Baixe, abra tudo e use no próximo domingo. Se o material não servir para o seu ministério, você pede o reembolso e devolvemos 100% do valor: 7 dias no Plano Básico e 30 dias no Kit Completo. Sem justificativa e sem burocracia.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="alt-bg">
+  <div class="w">
+    <h2>Antes de decidir</h2>
+    <details><summary>Serve para a minha igreja e denominação?</summary><p>Serve. As aulas são bíblicas e os arquivos vêm em Word editável, então você ajusta nomes, músicas e linguagem ao jeito da sua igreja.</p></details>
+    <details><summary>Para quais idades?</summary><p>De 3 a 11 anos. Cada aula traz adaptações para 3 a 5, 6 a 8 e 9 a 11 anos.</p></details>
+    <details><summary>Qual versão da Bíblia as aulas usam?</summary><p>Cada aula indica o texto por referência e o versículo da semana, e você usa a versão que a sua igreja adota.</p></details>
+    <details><summary>Preciso ter experiência para usar?</summary><p>Não. As aulas trazem o tempo de cada momento e as falas prontas, e o Bônus 3 guia quem acabou de assumir o ministério.</p></details>
+    <details><summary>Preciso do Word instalado?</summary><p>Não. Os arquivos abrem no Google Docs, no WPS e no LibreOffice, que são gratuitos. As planilhas abrem no Excel e no Google Planilhas, e o PDF abre em qualquer celular.</p></details>
+    <details><summary>Já estamos no fim de 2026. Vale comprar agora?</summary><p>Vale. O Bônus 1 traz a programação de Natal e fim de ano para usar já, e você começa 2027 com tudo pronto.</p></details>
+    <details><summary>Como e quando eu recebo?</summary><p>Logo após a confirmação do pagamento, você recebe no e-mail o link para baixar tudo. No Pix, a liberação é imediata.</p></details>
+  </div>
+</section>
+
+<section>
+  <div class="w" style="text-align:center">
+    <h2>O próximo domingo do seu ministério já tem aula</h2>
+    <p class="lead" style="margin-inline:auto">+100 documentos, acesso imediato, garantia de 30 dias.</p>
+    <p><a class="btn" href="#comprar-kit">Quero o Kit Completo · R$ 37</a></p>
+    <p><a class="small" href="#comprar-basico">Prefiro começar pelo Plano Básico, R$ 19,90</a></p>
+  </div>
+</section>
+
+<footer>
+  <div class="w">
+    <strong>Ministério Infantil Pronto 2027</strong><br>
+    Já comprou e não recebeu? Confira o spam e as promoções do seu e-mail.<br>
+    Material digital de uso pessoal e da sua igreja. A revenda não é permitida.
+  </div>
+</footer>
+</body>
+</html>
