@@ -1,3 +1,4 @@
+
 <!DOCTYPE html>
 <html lang="pt-BR">
 <head>
@@ -70,6 +71,14 @@ details p{margin:10px 0 0;color:var(--muted)}
 footer{padding:36px 0 56px;color:var(--muted);font-size:.85rem;text-align:center}
 @media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
 </style>
+<!-- Meta Pixel -->
+<script>
+!function(f,b,e,v,n,t,s){if(f.fbq)return;n=f.fbq=function(){n.callMethod?n.callMethod.apply(n,arguments):n.queue.push(arguments)};if(!f._fbq)f._fbq=n;n.push=n;n.loaded=!0;n.version='2.0';n.queue=[];t=b.createElement(e);t.async=!0;t.src=v;s=b.getElementsByTagName(e)[0];s.parentNode.insertBefore(t,s)}(window,document,'script','https://connect.facebook.net/en_US/fbevents.js');
+fbq('init','1001491482234926');
+fbq('track','PageView');
+fbq('track','ViewContent',{content_name:'Ministério Infantil Pronto 2027',value:37,currency:'BRL'});
+</script>
+<noscript><img height="1" width="1" style="display:none" src="https://www.facebook.com/tr?id=1001491482234926&ev=PageView&noscript=1"></noscript>
 </head>
 <body>
 <div class="top">Condição de lançamento: Kit Completo por R$ 37 · acesso imediato no seu e-mail</div>
@@ -167,7 +176,7 @@ footer{padding:36px 0 56px;color:var(--muted);font-size:.85rem;text-align:center
         <p class="small">só o essencial para começar</p>
         <div class="price"><s>R$ 47</s>R$ 19,90</div>
         <ul>
-          <li>10 aulas de escola dominical (fevereiro e março)</li>
+          <li>10 aulas de escola dominical (fevereiro a abril)</li>
           <li>Calendário 2027 e checklist mês a mês</li>
           <li>Cadastro e autorização das famílias</li>
           <li>30 documentos em PDF e Word</li>
@@ -176,7 +185,7 @@ footer{padding:36px 0 56px;color:var(--muted);font-size:.85rem;text-align:center
           <li class="no">Equipe de voluntários e datas especiais</li>
           <li class="no">Os 3 bônus</li>
         </ul>
-        <a class="btn alt" href="#comprar-basico">Quero o Plano Básico</a>
+        <a class="btn alt" href="#comprar-basico" data-plan="basico">Quero o Plano Básico</a>
         <p class="small" style="margin:10px 0 0">Garantia de 7 dias</p>
       </div>
       <div class="plan hot">
@@ -195,7 +204,7 @@ footer{padding:36px 0 56px;color:var(--muted);font-size:.85rem;text-align:center
           <li>Tudo em PDF e em Word editável</li>
           <li>Acesso vitalício</li>
         </ul>
-        <a class="btn" href="#comprar-kit">Quero o Kit Completo</a>
+        <a class="btn" href="#comprar-kit" data-plan="kit">Quero o Kit Completo</a>
         <p class="small" style="margin:10px 0 0">Garantia de 30 dias</p>
       </div>
     </div>
@@ -231,8 +240,8 @@ footer{padding:36px 0 56px;color:var(--muted);font-size:.85rem;text-align:center
   <div class="w" style="text-align:center">
     <h2>O próximo domingo do seu ministério já tem aula</h2>
     <p class="lead" style="margin-inline:auto">+100 documentos, acesso imediato, garantia de 30 dias.</p>
-    <p><a class="btn" href="#comprar-kit">Quero o Kit Completo · R$ 37</a></p>
-    <p><a class="small" href="#comprar-basico">Prefiro começar pelo Plano Básico, R$ 19,90</a></p>
+    <p><a class="btn" href="#comprar-kit" data-plan="kit">Quero o Kit Completo · R$ 37</a></p>
+    <p><a class="small" href="#comprar-basico" data-plan="basico">Prefiro começar pelo Plano Básico, R$ 19,90</a></p>
   </div>
 </section>
 
@@ -243,5 +252,13 @@ footer{padding:36px 0 56px;color:var(--muted);font-size:.85rem;text-align:center
     Material digital de uso pessoal e da sua igreja. A revenda não é permitida.
   </div>
 </footer>
+<script>
+document.querySelectorAll('a[data-plan]').forEach(function(a){
+  a.addEventListener('click',function(){
+    var kit=a.getAttribute('data-plan')==='kit';
+    if(window.fbq){fbq('track','InitiateCheckout',{content_name:kit?'Kit Completo':'Plano Básico',value:kit?37:19.9,currency:'BRL'});}
+  });
+});
+</script>
 </body>
 </html>
